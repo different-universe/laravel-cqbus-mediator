@@ -1,0 +1,8 @@
+vendor
+composer.lock
+phpbench.json
+phpunit.xml
+.benchmarks.cache
+.phpunit.cache
+.php-cs-fixer.cache
+.php-cs-fixer.php

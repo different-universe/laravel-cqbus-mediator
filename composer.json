@@ -1,0 +1,75 @@
+{
+    "name": "different-universe/laravel-cqbus-mediator",
+    "type": "library",
+    "description": "Lightweight, modern CQS Mediator for Laravel using PHP 8 attributes and auto-discovery.",
+    "keywords": [
+        "laravel",
+        "cqs",
+        "cqrs",
+        "mediator",
+        "message-bus",
+        "command-bus",
+        "attributes"
+    ],
+    "homepage": "https://github.com/different-universe/laravel-cqbus-mediator",
+    "support": {
+        "issues": "https://github.com/different-universe/laravel-cqbus-mediator/issues",
+        "source": "https://github.com/different-universe/laravel-cqbus-mediator"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Eugene Loboda",
+            "email": "different.universe@ukr.net"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/container": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/console": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/contracts": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/pipeline": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/support": "^11.0 || ^12.0 || ^13.0",
+        "spatie/php-structure-discoverer": "^2.3"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.5",
+        "mockery/mockery": "^1.6",
+        "orchestra/testbench": "^9.0 || ^10.0 || ^11.0",
+        "phpbench/phpbench": "^1.4",
+        "phpunit/phpunit": "^9.5 || ^10.0 || ^11.0 || ^12.0 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "DifferentUniverse\\CqbusMediator\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DifferentUniverse\\CqbusMediator\\Tests\\": "tests/",
+            "DifferentUniverse\\CqbusMediator\\Benchmarks\\": "benchmarks/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DifferentUniverse\\CqbusMediator\\MediatorServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "cs-fix": "php-cs-fixer fix --allow-risky=yes",
+        "cs-check": "php-cs-fixer fix --dry-run --diff --allow-risky=yes",
+        "test": "phpunit",
+        "test-unit": "phpunit --testsuite Unit",
+        "test-feature": "phpunit --testsuite Feature",
+        "benchmark": "php vendor/phpbench/phpbench/bin/phpbench run --report=aggregate",
+        "benchmark-load-data-provider": "php vendor/phpbench/phpbench/bin/phpbench run benchmarks/LoadDataProviderBench.php --report=aggregate",
+        "benchmark-dispatch": "php vendor/phpbench/phpbench/bin/phpbench run benchmarks/DispatchBench.php --report=aggregate"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

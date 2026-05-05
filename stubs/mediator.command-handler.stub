@@ -1,0 +1,17 @@
+<?php
+
+namespace {{ namespace }};
+
+use DifferentUniverse\CqbusMediator\Attributes\Handlers\CommandHandler;
+
+#[CommandHandler('{{ input_channel }}')]
+class {{ class }}
+{
+    /**
+     * Execute the command handler.
+     */
+    public function handle($command)
+    {
+        //
+    }
+}

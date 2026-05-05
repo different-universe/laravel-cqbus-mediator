@@ -1,0 +1,17 @@
+<?php
+
+namespace {{ namespace }};
+
+use DifferentUniverse\CqbusMediator\Attributes\Handlers\InternalHandler;
+
+#[InternalHandler('{{ input_channel }}')]
+class {{ class }}
+{
+    /**
+     * Execute the internal handler.
+     */
+    public function handle($data)
+    {
+        //
+    }
+}

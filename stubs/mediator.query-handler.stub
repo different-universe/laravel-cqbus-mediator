@@ -1,0 +1,17 @@
+<?php
+
+namespace {{ namespace }};
+
+use DifferentUniverse\CqbusMediator\Attributes\Handlers\QueryHandler;
+
+#[QueryHandler('{{ input_channel }}')]
+class {{ class }}
+{
+    /**
+     * Execute the query handler.
+     */
+    public function handle($query)
+    {
+        //
+    }
+}
